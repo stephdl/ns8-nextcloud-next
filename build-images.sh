@@ -25,7 +25,7 @@ if ! buildah containers --format "{{.ContainerName}}" | grep -q nodebuilder-next
 fi
 
 redis_image="docker.io/redis:8.10.3-alpine"
-mariadb_image="docker.io/mariadb:12.3.3"
+mariadb_image="docker.io/mariadb:12.3.4"
 nginx_image="docker.io/nginx:1.30.7-alpine"
 harp_image="ghcr.io/nextcloud/nextcloud-appapi-harp:v0.4.8"
 
