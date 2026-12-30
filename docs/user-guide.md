@@ -1,5 +1,7 @@
 # User guide
 
+**English** · [Français](fr/user-guide.md) · [Español](es/user-guide.md) · [Italiano](it/user-guide.md) · [Deutsch](de/user-guide.md)
+
 This guide is for the person who uses Nextcloud. Your administrator gives you the address of
 the server, for example `https://cloud.example.org`, and your account.
 
