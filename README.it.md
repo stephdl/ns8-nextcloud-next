@@ -103,7 +103,7 @@ Per eseguire la suite sul proprio nodo, vedere
 
 ## Traduzioni
 
-L'interfaccia è tradotta in inglese, francese, italiano, tedesco, spagnolo, portoghese,
-portoghese brasiliano, basco, olandese, arabo, tamil e ucraino, in
-`ui/public/i18n/<lang>/translation.json`. Questo README e le pagine di `docs/` sono tradotti in
-francese, spagnolo, italiano e tedesco, in `README.<lang>.md` e `docs/<lang>/`.
+L'interfaccia è tradotta in inglese, francese, italiano, tedesco, spagnolo, portoghese, basco,
+olandese, arabo, tamil e ucraino, in `ui/public/i18n/<lang>/translation.json`. Questo README e
+le pagine di `docs/` sono tradotti in francese, spagnolo, italiano e tedesco, in
+`README.<lang>.md` e `docs/<lang>/`.

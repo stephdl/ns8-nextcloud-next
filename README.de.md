@@ -106,7 +106,7 @@ Um die Testsuite auf Ihrem eigenen Knoten auszuführen, siehe
 ## Übersetzungen
 
 Die Oberfläche ist ins Englische, Französische, Italienische, Deutsche, Spanische,
-Portugiesische, brasilianische Portugiesisch, Baskische, Niederländische, Arabische, Tamilische
-und Ukrainische übersetzt, in `ui/public/i18n/<lang>/translation.json`. Diese README und die
-Seiten in `docs/` sind ins Französische, Spanische, Italienische und Deutsche übersetzt, in
-`README.<lang>.md` und `docs/<lang>/`.
+Portugiesische, Baskische, Niederländische, Arabische, Tamilische und Ukrainische übersetzt, in
+`ui/public/i18n/<lang>/translation.json`. Diese README und die Seiten in `docs/` sind ins
+Französische, Spanische, Italienische und Deutsche übersetzt, in `README.<lang>.md` und
+`docs/<lang>/`.
