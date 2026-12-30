@@ -1,7 +1,9 @@
 # Admin guide
 
+**English** · [Français](fr/admin-guide.md) · [Español](es/admin-guide.md) · [Italiano](it/admin-guide.md) · [Deutsch](de/admin-guide.md)
+
 This guide is for the NS8 administrator who runs the module. The person who uses Nextcloud
-has its own [user guide](user-guide.md). How the module works inside is in
+has their own [user guide](user-guide.md). How the module works inside is in
 [architecture](architecture.md).
 
 The examples use the instance `nextcloud-next1`.

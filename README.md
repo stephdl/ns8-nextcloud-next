@@ -1,5 +1,7 @@
 # ns8-nextcloud-next
 
+**English** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
+
 A [Nextcloud](https://nextcloud.com) module for [NethServer 8](https://github.com/NethServer/ns8-core),
 built on the latest Nextcloud release and the stable branch of its dependencies.
 It is a fork of [ns8-nextcloud](https://github.com/NethServer/ns8-nextcloud) made to test
@@ -14,7 +16,7 @@ if needed.
 | MariaDB | 12.3 LTS |
 | Redis | 8 |
 | nginx | 1.30 stable |
-| notify_push | 1.4 |
+| notify_push | 1.5.1 |
 
 ```mermaid
 flowchart LR
@@ -93,5 +95,9 @@ CI runs only the install scenario until nextcloud-next is published in the forge
 To run the suite on your own node, see
 [Running tests locally](https://github.com/NethServer/ns8-github-actions/blob/v1/README.md#running-tests-locally).
 
-The UI is translated by hand in every language under [ui/public/i18n](ui/public/i18n).
-English is the source. Add a new key to every language in the same change.
+## Translations
+
+The UI is translated into English, French, Italian, German, Spanish, Portuguese, Basque, Dutch,
+Arabic, Tamil and Ukrainian, in `ui/public/i18n/<lang>/translation.json`. This README and the
+pages of `docs/` are translated into French, Spanish, Italian and German, in `README.<lang>.md`
+and `docs/<lang>/`.
